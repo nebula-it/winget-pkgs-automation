@@ -1,0 +1,8 @@
+{
+  "name": "gitops-promoter",
+  "repoUrl": "argoproj-labs/gitops-promoter",
+  "wingetManifestPath": "manifests/a/argoproj/gitops-promoter",
+  "packageIdentifier": "argoproj.gitops-promoter",
+  "submittedVersion": "0.45.0",
+  "submittedPrURL": "https://github.com/microsoft/winget-pkgs/pull/449739"
+}
